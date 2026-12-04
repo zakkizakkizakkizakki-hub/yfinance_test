@@ -2,11 +2,11 @@
 ============================================================
 📡 Market Monitor
 ============================================================
-[ Latest ] 2026-12-04 22:41:23
-[ run_id ] 20261204_134122Z_171504
- - USDJPY:   160.494003 (✅正常) date=2026-12-04 src=yfinance
- - BTC  : 52430.429688 (✅正常) date=2026-12-04 src=yfinance
- - Gold :  3729.699951 (✅正常) date=2026-12-04 src=yfinance
- - US10Y:     5.074000 (✅正常) date=2026-12-04 src=yfinance
- - Oil  :    82.260002 (✅正常) date=2026-12-04 src=yfinance
- - VIX  :    19.910000 (✅正常) date=2026-12-04 src=yfinance
+[ Latest ] 2026-12-05 06:40:46
+[ run_id ] 20261204_214045Z_713662
+ - USDJPY:   160.707001 (✅正常) date=2026-12-04 src=yfinance
+ - BTC  : 48120.210938 (✅正常) date=2026-12-04 src=yfinance
+ - Gold :  3809.699951 (✅正常) date=2026-12-04 src=yfinance
+ - US10Y:     5.022000 (✅正常) date=2026-12-04 src=yfinance
+ - Oil  :    83.019997 (✅正常) date=2026-12-04 src=yfinance
+ - VIX  :    21.670000 (✅正常) date=2026-12-04 src=yfinance
