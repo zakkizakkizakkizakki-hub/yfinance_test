@@ -2,10 +2,10 @@
 ============================================================
 📡 Market Monitor
 ============================================================
-[ Latest ] 2027-01-01 16:42:41
-[ run_id ] 20270101_074051Z_168456
+[ Latest ] 2027-01-02 01:07:21
+[ run_id ] 20270101_160531Z_646598
  - USDJPY:   162.550003 (✅正常) date=2027-01-01 src=yfinance
- - BTC  : 49290.550781 (✅正常) date=2027-01-01 src=yfinance
+ - BTC  : 49026.058594 (✅正常) date=2027-01-01 src=yfinance
  - Gold :     0.000000 (⚠️欠損) date=nan src=yfinance
    Warning: Gold_fail: NoNumericClose
  - US10Y:     5.200000 (✅正常) date=2027-01-01 src=yfinance
